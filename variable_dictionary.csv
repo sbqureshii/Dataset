@@ -1,0 +1,13 @@
+Variable,Data Type,Allowed Values / Codes,Description
+ID,Integer,1–93,Sequential row identifier across the combined dataset (Dawn + Nawai Waqt).
+Outlet,Categorical (text),Dawn; Nawai Waqt,News outlet the story was published in.
+Language,Categorical (text),English; Urdu,"Language of publication (English for Dawn, Urdu for Nawai Waqt)."
+Sr. (within outlet),Integer,1–57 (Dawn); 1–36 (Nawai Waqt),Original serial number of the story within its outlet's coding sheet (Table 1.1 / Table 1.2).
+Date,"Date (text, DD Mon YYYY)",01 May 2023 – 30 Apr 2024 (nominal window; a small number of rows fall outside this range as originally recorded),Publication date of the story as recorded in the outlet's online archive.
+City,Categorical (text),"Free text; e.g. Islamabad, Jaranwala, Lahore, Karachi, Rawalpindi, Faisalabad, Sargodha, Peshawar, etc. '—' or 'No data' where unavailable",City named in the story's dateline or the primary location of the reported event.
+By-line,Categorical (numeric code),1 = Yes; 2 = No,Whether the story carried a named reporter's byline.
+Class,Categorical (numeric code),1 = Christian; 2 = Hindu; 3 = Ahmadi; 4 = Others; 5 = Minority Rights (general/cross-community),The minority community the story concerns.
+Format,Categorical (numeric code),1 = New story; 2 = Follow-up story,Whether the story was a new report or a follow-up to an earlier one.
+Subject,Categorical (numeric code),1 = Male individual; 2 = Female individual; 3 = Whole community,"Whether the affected party was a male individual, female individual, or the whole community."
+Length,Categorical (numeric code),1 = 0–3 min; 2 = 3.1–6 min; 3 = 6.1+ min,"Approximate read/segment length of the story, grouped into three bands."
+Angle,Categorical (numeric code),1 = Human development; 2 = General violence; 3 = Religious violence; 4 = Others,The dominant story angle.
